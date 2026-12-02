@@ -47,6 +47,8 @@ li { margin-bottom: 0.15rem; }
 
 .muted { color: var(--muted); }
 
+.links { margin: -0.6rem 0 1rem; }
+
 .back { display: inline-block; margin-bottom: 1.25rem; font-size: 0.95rem; }
 
 .books li { margin-bottom: 0.1rem; }
