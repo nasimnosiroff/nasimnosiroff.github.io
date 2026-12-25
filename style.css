@@ -62,4 +62,13 @@ footer {
   color: var(--muted);
 }
 
-footer.fine { font-size: 0.75rem; }
+body:has(footer.fine) { position: relative; min-height: 100vh; }
+footer.fine {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 0.6rem;
+}
