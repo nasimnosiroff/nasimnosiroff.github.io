@@ -61,3 +61,5 @@ footer {
   font-size: 0.9rem;
   color: var(--muted);
 }
+
+footer.fine { font-size: 0.75rem; }
